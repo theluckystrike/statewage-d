@@ -1,0 +1,9 @@
+.dub/
+*.o
+*.obj
+*.lst
+*.a
+/statewage
+/statewage-test-*
+__test__*__
+dub.selections.json

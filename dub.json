@@ -1,0 +1,12 @@
+{
+	"name": "statewage",
+	"description": "A small, dependency-free D library for U.S. take-home pay math: 2025 federal income tax brackets, FICA (Social Security + Medicare), a flat state-tax estimate, and gross-to-net and hourly-to-annual conversions.",
+	"homepage": "https://statewage.com",
+	"authors": [
+		"statewage"
+	],
+	"license": "MIT",
+	"copyright": "Copyright © 2026, statewage",
+	"targetType": "library",
+	"dependencies": {}
+}
